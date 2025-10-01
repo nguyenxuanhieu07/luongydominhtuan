@@ -1,0 +1,160 @@
+@media (max-width:575px) {
+	.section-title {
+		font-size: 22px;
+		margin-bottom: 20px;
+	}
+
+	.section-hello {
+		padding: 20px 0;
+
+		.section-title {
+			margin-bottom: 0;
+		}
+	}
+
+	.section-solution {
+		margin-bottom: 60px;
+	}
+
+	.list-solution {
+		padding: 0 15px;
+
+		.inner {
+			font-size: 18px;
+			gap: 6px;
+			flex-flow: column;
+			text-align: center;
+			margin-right: -15px;
+		}
+
+		.item {
+			padding: 15px;
+
+			&:nth-child(-n+6) {
+				border-bottom: 1px solid $color_main_2;
+			}
+
+			&:nth-child(odd) {
+				&::after {
+					content: '';
+					position: absolute;
+					width: 30px;
+					height: 30px;
+					border-radius: 50%;
+					background: #fff;
+					right: -30px;
+					bottom: -30px;
+					transform: translate(-50%, -50%);
+					z-index: 2;
+				}
+			}
+
+			&:nth-child(even) {
+				.inner {
+					border-right: none;
+				}
+
+				&::after {
+					content: '';
+					display: none;
+				}
+			}
+		}
+	}
+
+	.slick {
+
+		&-prev {
+			left: 15px;
+		}
+
+		&-next {
+			right: 15px;
+		}
+
+	}
+
+	.section-work {
+		margin-bottom: 60px;
+
+		.slick {
+			&-track {
+				left: -33%;
+			}
+
+		}
+	}
+
+	.handbook-list {
+		gap: 30px;
+	}
+
+	.section-video {
+		.slick {
+			&-track {
+				left: -33%;
+			}
+		}
+	}
+
+	.section-mission {
+		margin-bottom: 60px;
+	}
+
+	.section-title-bg {
+		width: auto;
+		text-align: center;
+		font-size: 16px;
+	}
+
+	.list-mission {
+		.inner {
+			display: flex;
+			gap: 24px;
+			align-items: center;
+
+			&-icon {
+				margin: 0;
+			}
+
+			&-content {
+				text-align: left;
+			}
+
+			&-title {
+				margin-bottom: 8px;
+			}
+
+			&:first-child {
+				margin-bottom: 20px;
+				padding-bottom: 20px;
+			}
+		}
+
+		.item {
+			&:last-child {
+				.inner {
+					&:first-child {
+						margin-top: 20px;
+						padding-top: 20px;
+						border-top: 1px solid $color_main_2;
+
+					}
+				}
+			}
+		}
+	}
+
+	.section-video {
+		margin-bottom: 60px;
+	}
+
+	.section-handbook {
+		margin-bottom: 60px;
+	}
+
+	.mission-qoute {
+		margin-top: 30px;
+		width: 100%;
+	}
+}

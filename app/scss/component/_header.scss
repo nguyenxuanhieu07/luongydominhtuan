@@ -1,0 +1,156 @@
+.header {
+	background: linear-gradient(0deg, #3C2517 52.17%, #865739 130.42%);
+	padding: 17px 142px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	&-cap {
+		display: flex;
+		column-gap: 6px;
+		align-items: center;
+		justify-content: center;
+		font-size: 12px;
+		font-weight: 600;
+		text-transform: uppercase;
+		color: $color_main;
+		background: #FFBE5D;
+		padding-top: 12px;
+		padding-bottom: 6px;
+	}
+
+	&-logo {
+		width: 242px;
+		height: 50px;
+		flex-shrink: 0;
+
+		.logo {
+			display: block;
+		}
+	}
+
+	&-cta {
+		display: flex;
+		column-gap: 30px;
+		align-items: center;
+
+		&-btn {
+			height: 42px;
+			padding: 11px 32px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			column-gap: 9px;
+			color: #FFBE5D;
+			font-weight: 700;
+			font-size: 16px;
+			border: 1px solid #FFBE5D;
+			border-radius: 20px;
+
+			&:hover {
+				background: #FFBE5D;
+				color: $color_main;
+			}
+		}
+
+		&-search {
+			color: #FFBE5D;
+			font-size: 24px;
+
+			&:hover {
+				color: #fff;
+			}
+		}
+	}
+}
+
+.menu-header {
+	.navbar-nav {
+		column-gap: 30px;
+	}
+
+	.nav {
+		&-link {
+			padding: 0 !important;
+			color: #fff;
+			font-weight: 500;
+			font-size: 16px;
+
+			&:hover {
+				color: $color_main_2;
+			}
+		}
+
+
+		&-item {
+			.dropdown-menu {
+				display: block;
+				transition: all .3s;
+				transform: translateY(30px);
+				opacity: 0;
+				visibility: hidden;
+			}
+
+			&.dropdown:hover {
+				&>.dropdown-menu {
+					opacity: 1;
+					visibility: visible;
+					transform: translateY(0);
+				}
+			}
+		}
+	}
+}
+
+@media(max-width:575px) {
+	.header {
+		padding: 12px 15px 23px 15px;
+		position: relative;
+
+		&-cap {
+			padding: 8px 39px;
+			font-size: 11px;
+			line-height: 1;
+		}
+
+		&-menu {
+			position: relative;
+		}
+	}
+
+	.menu-header {
+		position: absolute;
+		transform: translateX(-100%);
+		opacity: 0;
+		visibility: hidden;
+		align-items: flex-start;
+		padding-top: 30px;
+		left: -18px;
+		background: linear-gradient(0deg, #3C2517 52.17%, #865739 130.42%);
+		top: 73px;
+		width: 70vw;
+		height: 60vh;
+		transition: all .3s;
+
+		&.show-menu {
+			transform: translateX(0);
+			opacity: 1;
+			visibility: visible;
+		}
+
+		.navbar-nav {
+			gap: 20px;
+		}
+
+		.nav {
+			&-item {
+				.dropdown-menu {
+					display: none;
+					&.show{
+						display: block;
+					}
+				}
+			}
+		}
+	}
+}
